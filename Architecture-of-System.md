@@ -1,0 +1,1 @@
+This is the architecture of our system, this includes the internal and external dependencies. 
