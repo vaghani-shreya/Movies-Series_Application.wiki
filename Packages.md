@@ -4,7 +4,7 @@ In our code we have 3 packages in the source code:
 2. testCases - This package includes all of our test cases
 3. Analytics - This package includes the analytics page
 4. ratings - This package includes all of the ratings features
-## Front
+## front
 The files included in this package are:
 1. LoginPage.java - Main login page for the app
 2. ForgotPasswordPage.java - First page shown if the user forgets password
